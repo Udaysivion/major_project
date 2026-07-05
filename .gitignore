@@ -1,0 +1,5 @@
+*.npy
+*.rar
+*.mmdb
+*.pyc
+__pycache__/
